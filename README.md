@@ -86,4 +86,4 @@ hl.layer_rule({ match = { namespace = "^(omarchy-bar|omarchy-menu|omarchy-notifi
   <a href="https://github.com/JeoCrypto/omarchy-snap-layouts">Snap Layouts</a>
 </p>
 
-<p align="center"><sub>MIT licence. The wallpapers were made for this theme and are covered by the same licence.</sub></p>
+<p align="center"><sub>Contributed by <a href="https://vgsi.pt">VGSI</a> · MIT licence. The wallpapers were made for this theme and are covered by the same licence.</sub></p>
