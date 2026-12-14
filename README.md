@@ -70,6 +70,19 @@ hl.config({
 hl.layer_rule({ match = { namespace = "^(omarchy-bar|omarchy-menu|omarchy-notifications)$" }, blur = true, ignore_alpha = 0.2 })
 ```
 
+**Titlebars on every window, Chrome included** (optional, in `extras/`):
+
+- `extras/hypr/titlebars.lua`: copy to `~/.config/hypr/`, then add to `~/.config/hypr/hyprland.lua`:
+  ```lua
+  local titlebars = require("hypr.titlebars")
+  titlebars.install()
+  -- ... rest of your config ...
+  titlebars.finish()
+  ```
+- `extras/bin/jeo-window-minimize`: copy to `~/.local/bin/` (the minimize button uses it). The arrange button opens [Snap Layouts](https://github.com/JeoCrypto/omarchy-snap-layouts).
+- Chrome gets the bar once it uses the system title bar: turn on **Use system title bar and borders** in `chrome://settings/appearance`.
+- `extras/chrome-flags.conf`: a compact Chrome UI whose tab text matches the titlebar.
+
 **Fonts used in the demo** (all free):
 
 - [Commit Mono](https://commitmono.com) for terminals and the bar: install `otf-commit-mono-nerd`, then run `omarchy font set "CommitMono Nerd Font"`
