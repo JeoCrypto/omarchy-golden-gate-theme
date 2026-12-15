@@ -94,6 +94,7 @@ hl.layer_rule({ match = { namespace = "^(omarchy-bar|omarchy-menu|omarchy-notifi
 <p align="center">
   <b>Part of the Golden Gate set for Omarchy</b><br>
   <a href="https://github.com/JeoCrypto/omarchy-golden-gate-theme">Golden Gate theme</a> ·
+  <a href="https://github.com/JeoCrypto/omarchy-golden-gate-light-theme">Golden Gate Light</a> ·
   <a href="https://github.com/JeoCrypto/omarchy-glass-dock">Glass Dock</a> ·
   <a href="https://github.com/JeoCrypto/omarchy-spotlight-apps">Spotlight Apps</a> ·
   <a href="https://github.com/JeoCrypto/omarchy-snap-layouts">Snap Layouts</a>
