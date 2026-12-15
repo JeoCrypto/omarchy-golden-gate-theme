@@ -83,9 +83,10 @@ hl.layer_rule({ match = { namespace = "^(omarchy-bar|omarchy-menu|omarchy-notifi
 - Chrome gets the bar once it uses the system title bar: turn on **Use system title bar and borders** in `chrome://settings/appearance`.
 - `extras/chrome-flags.conf`: a compact Chrome UI whose tab text matches the titlebar.
 
-**Fonts used in the demo** (all free):
+**Recommended fonts:**
 
-- [Commit Mono](https://commitmono.com) for terminals and the bar: install `otf-commit-mono-nerd`, then run `omarchy font set "CommitMono Nerd Font"`
+- [Berkeley Mono](https://usgraphics.com/products/berkeley-mono) for terminals, Neovim and the bar. It's a paid font from U.S. Graphics Company: buy it, put the font files in `~/.local/share/fonts/`, then run `omarchy font set "Berkeley Mono"`
+- Free alternative: [Commit Mono](https://commitmono.com), used in the demo: install `otf-commit-mono-nerd`, then run `omarchy font set "CommitMono Nerd Font"`
 - [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont) for menus and apps
 - [Literata](https://github.com/googlefonts/literata) for reading
 
